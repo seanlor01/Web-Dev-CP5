@@ -1,2 +1,2 @@
-# Web-Dev-CP5
-Introduction to Web Development Checkpoint 5
+# Web-Dev-LP5
+Introduction to Web Development Lesson Plan 5
